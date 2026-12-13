@@ -1,0 +1,14 @@
+:root{--bg:#0B1430;--ink:#F4F2EA;--sub:#B3BCD6;--gold:#DDBD78;--card:#13204A;--line:rgba(221,189,120,.25)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 30% -10%,#1C4A5A 0,transparent 55%),var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN",sans-serif;line-height:1.85;font-size:16px;min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:32px 16px 48px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+header img{width:64px;height:64px;border-radius:15px;box-shadow:0 3px 14px rgba(0,0,0,.4)}
+h1{font-size:23px;margin:0;line-height:1.4;font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+h2{font-size:19px;margin:36px 0 10px;padding-left:12px;border-left:4px solid var(--gold);color:var(--gold);font-family:"Hiragino Mincho ProN","Yu Mincho",serif}
+h3{font-size:16px;margin:20px 0 4px}
+p,li{margin:6px 0}
+.lead{font-size:17px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+a{color:#9CC3FF}
+small,footer{color:var(--sub)}
